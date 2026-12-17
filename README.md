@@ -59,4 +59,4 @@ I am a student at 1337, right now I am focusing on learning Web development and 
 ### 📡 CONNECT
 
 *   **GitHub:** [@YadibDev](https://github.com/YadibDev)
-*   **Linkedin:** [@adib-yassine]([https://github.com/YadibDev](https://www.linkedin.com/in/adib-yassine/))
+*   **Linkedin:** [@adib-yassine](https://github.com/YadibDev](https://www.linkedin.com/in/adib-yassine/)
