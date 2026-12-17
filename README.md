@@ -1,4 +1,4 @@
-# BACK_END DEVELOPER STUDENT
+# FULL-STACK WEB DEVELOPER STUDENT
 
 I am a student at 1337, right now I am focusing on learning the basics of a back-end development and improving my skills in networking and algorithms .
 
